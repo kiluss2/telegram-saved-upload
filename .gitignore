@@ -1,0 +1,18 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local Telegram credentials and user sessions.
+config.env
+*.session
+*.session-journal
+state.json
+watcher.lock
+
+# Logs and local runtime output.
+*.log
+logs/
+dist/
+build/
